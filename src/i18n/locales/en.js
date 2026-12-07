@@ -16,7 +16,7 @@ const projectCopy = {
     title: 'FR Consultorio',
     kind: 'Admin panel',
     description:
-      'Practice management SaaS for a dental clinic: patient records, scheduling, treatments, billing, and clinical documents. Private production system for the client.',
+      'Dental practice management system in production since July 2026. I developed the product from requirements through deployment and support: patient records, scheduling, clinical history, dental charting, and manual payment records. The current version uses React and Django REST; a new TypeScript and Node.js generation is in development, with improvements to the interface, permissions, and software quality.',
   },
   'fumigaciones-paz': {
     title: 'Control Total Fumigaciones Paz',
@@ -65,12 +65,12 @@ export const en = {
       greeting: 'Hi, I’m',
       name: 'Lucas Ridolfi',
       role: 'Full Stack Developer',
-      tagline: 'React · Next.js · Node.js · MongoDB',
+      tagline: 'React · Node.js · TypeScript',
       descriptionLead: 'I build with',
-      descriptionStack: 'React, Next.js, Node.js, and MongoDB',
+      descriptionStack: 'React, TypeScript, Node.js, and databases',
       descriptionRest:
         '. I develop internal systems at Entheus Seguridad Privada and also work as a freelance developer.',
-      descriptionSecond: 'I’m currently studying Java backend at Talento Tech.',
+      descriptionSecond: 'I integrate AI into requirements analysis, planning, incremental development, and software validation.',
       ctaProjects: 'View projects',
       ctaContact: 'Get in touch',
       ctaCv: 'Download CV',
@@ -148,7 +148,7 @@ export const en = {
     },
     {
       id: 'autonomo-frontend',
-      role: 'Developer',
+      role: 'Full Stack Developer',
       company: 'Freelance',
       period: 'Sep 2025 - Present',
       periodDateTime: '2025-09',
@@ -184,7 +184,7 @@ export const en = {
       highlights: [
         'Inbound and outbound calls.',
         'Database management.',
-        'Legal representation agreements.',
+        'Follow-up with prospective clients in workplace injury cases.',
         'Appointment scheduling and calendar management.',
         'Sales closing and follow-up.',
       ],
@@ -195,7 +195,7 @@ export const en = {
     eyebrow: 'Personal project',
     year: '2026',
     description:
-      'The site where I offer web design services: a fast landing page with clear packages, real client work, visible pricing, and a short path to contact me.',
+      'A former web design services website: a fast landing page with clear packages, real client work, visible pricing, and a short path to contact me.',
     stack: ['React', 'Vite', 'React Router', 'CSS'],
     image: '/projects/tu-espacio-online-hero.png',
     initials: 'TE',
