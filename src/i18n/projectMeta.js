@@ -1,6 +1,15 @@
 /** Campos no traducibles por proyecto (orden del timeline). */
 export const PROJECT_META = [
   {
+    id: 'fr-consultorio',
+    featured: true,
+    year: '2026',
+    stack: ['React', 'Django', 'DRF', 'PostgreSQL', 'Axios', 'Vercel', 'Render'],
+    image: '/projects/fr-consultorio.png',
+    initials: 'FC',
+    privateProject: true,
+  },
+  {
     id: 'ron',
     featured: true,
     year: '2026',
@@ -19,15 +28,6 @@ export const PROJECT_META = [
     },
     image: '/projects/fannyruth.jpg',
     initials: 'FR',
-  },
-  {
-    id: 'fr-consultorio',
-    featured: true,
-    year: '2026',
-    stack: ['React', 'Django', 'DRF', 'PostgreSQL', 'Axios', 'Vercel', 'Render'],
-    image: '/projects/fr-consultorio.png',
-    initials: 'FC',
-    privateProject: true,
   },
   {
     id: 'fumigaciones-paz',
