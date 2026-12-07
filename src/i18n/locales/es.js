@@ -16,7 +16,7 @@ const projectCopy = {
     title: 'FR Consultorio',
     kind: 'Panel de gestión',
     description:
-      'Sistema de gestión para un consultorio odontológico. Panel interno con alta de pacientes, agenda de turnos, registro de tratamientos, control de caja y pagos, y carga de documentación clínica. Desarrollado como SaaS privado para uso profesional del cliente.',
+      'Sistema de gestión odontológica en producción desde julio de 2026. Desarrollé el producto desde el relevamiento hasta el despliegue y soporte: pacientes, agenda, historia clínica, odontograma y registro manual de pagos. La versión actual utiliza React y Django REST; estoy desarrollando una nueva generación con TypeScript y Node.js, con mejoras de interfaz, permisos y calidad de software.',
   },
   'fumigaciones-paz': {
     title: 'Control Total Fumigaciones Paz',
@@ -65,12 +65,12 @@ export const es = {
       greeting: 'Hola, soy',
       name: 'Lucas Ridolfi',
       role: 'Full Stack Developer',
-      tagline: 'React · Next.js · Node.js · MongoDB',
+      tagline: 'React · Node.js · TypeScript',
       descriptionLead: 'Desarrollo con',
-      descriptionStack: 'React, Next.js, Node.js y MongoDB',
+      descriptionStack: 'React, TypeScript, Node.js y bases de datos',
       descriptionRest:
         '. Trabajo en el desarrollo de sistemas internos en Entheus Seguridad Privada y, a su vez, soy desarrollador freelance.',
-      descriptionSecond: 'Actualmente curso backend Java en Talento Tech.',
+      descriptionSecond: 'Integro IA en el análisis, la planificación, el desarrollo incremental y la validación de software.',
       ctaProjects: 'Ver proyectos',
       ctaContact: 'Contáctame',
       ctaCv: 'Descargar CV',
@@ -148,7 +148,7 @@ export const es = {
     },
     {
       id: 'autonomo-frontend',
-      role: 'Programador',
+      role: 'Desarrollador Full Stack',
       company: 'Freelance',
       period: 'sept. 2025 - actualidad',
       periodDateTime: '2025-09',
@@ -184,7 +184,7 @@ export const es = {
       highlights: [
         'Llamadas entrantes y salientes.',
         'Gestión de base de datos.',
-        'Formalizar acuerdos de representación legal.',
+        'Seguimiento de potenciales clientes por casos ART.',
         'Coordinar citas y administración de agenda.',
         'Cierre de venta y seguimiento.',
       ],
@@ -195,7 +195,7 @@ export const es = {
     eyebrow: 'Proyecto propio',
     year: '2026',
     description:
-      'Es el sitio donde presento mi servicio de diseño web. Armé una landing clara y rápida: qué ofrezco, cómo trabajo, ejemplos reales de clientes y precios visibles. Todo pensado para que alguien entienda la propuesta en minutos y pueda contactarme.',
+      'Fue el sitio donde presenté mi servicio de diseño web. Armé una landing clara y rápida: qué ofrezco, cómo trabajo, ejemplos reales de clientes y precios visibles. Todo pensado para que alguien entienda la propuesta en minutos y pueda contactarme.',
     stack: ['React', 'Vite', 'React Router', 'CSS'],
     image: '/projects/tu-espacio-online-hero.png',
     initials: 'TE',
